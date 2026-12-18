@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar"
 import Hero from "./components/Hero"
 import Features from "./components/Features"
+import Tour from "./components/Tour"
 import Showcase from "./components/Showcase"
 import Security from "./components/Security"
 import CTA from "./components/CTA"
@@ -25,6 +26,7 @@ export default function App() {
           <Navbar />
           <Hero />
           <Features />
+          <Tour />
           <Showcase />
           <Security />
           <CTA />

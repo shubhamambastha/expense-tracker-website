@@ -1,4 +1,5 @@
 import PhoneMockup from "./PhoneMockup"
+import home from "../assets/screens/home.webp"
 
 export default function Hero() {
   return (
@@ -31,7 +32,12 @@ export default function Hero() {
         </div>
       </div>
 
-      <PhoneMockup className="shrink-0" />
+      <PhoneMockup
+        src={home}
+        alt="Jebbo home screen: total balance, this month's income and spending, and how much is safe to spend"
+        loading="eager"
+        className="shrink-0"
+      />
     </section>
   )
 }

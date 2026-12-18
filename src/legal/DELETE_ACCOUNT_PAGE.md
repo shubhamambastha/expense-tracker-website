@@ -24,12 +24,13 @@ If you've uninstalled Jebbo or can't sign in, email **support@imcremars.xyz** fr
 
 - **Database backups:** none. We don't keep database backups, so no backup copy remains.
 - **Service logs:** request logs hold your account ID, the endpoint, and the response status and timing, but no financial data. They're deleted after **7 days**.
+- **Usage events, error reports, and app logs:** which screens and features you used, and errors the app hit, never your amounts, names, notes, or anything else you type. They're kept for up to **12 months**, then deleted. Deleting your account doesn't remove them automatically yet: email **support@imcremars.xyz** and we'll delete them.
 
 We keep nothing else once your account is deleted.
 
 ## Guest mode
 
-If you used Jebbo without an account, your data never reached us, so there's nothing for us to delete. It stays on your device until you delete the app.
+If you used Jebbo without an account, your records never reached us, so there's nothing for us to delete. They stay on your device until you delete the app. The app does send anonymous usage events in guest mode, tied to a random ID rather than to you, and they're kept as described above.
 
 ## Just want a fresh start?
 
