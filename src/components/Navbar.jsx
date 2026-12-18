@@ -9,7 +9,7 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-8 text-sm text-text-muted md:flex">
           <a href="/#features" className="transition-colors hover:text-text">Features</a>
-          <a href="/#showcase" className="transition-colors hover:text-text">App</a>
+          <a href="/#tour" className="transition-colors hover:text-text">App</a>
           <a href="/#security" className="transition-colors hover:text-text">Security</a>
         </div>
 

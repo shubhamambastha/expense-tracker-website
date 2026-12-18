@@ -3,7 +3,7 @@ import googlePlayBadge from "../assets/badges/google-play-badge.svg"
 // Paste the live listing URLs here. Empty = badge renders as "Coming soon" instead of a dead link.
 const storeLinks = {
   apple: "",
-  google: "",
+  google: "https://play.google.com/store/apps/details?id=com.cremarsservices.jebbo",
 }
 
 function StoreLink({ href, children }) {
